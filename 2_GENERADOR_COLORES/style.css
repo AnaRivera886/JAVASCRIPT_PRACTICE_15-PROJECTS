@@ -1,0 +1,73 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #67295a;
+}
+
+.container{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 500px;
+    height: 500px;
+    border-radius: 18px;
+    box-shadow: 2px 3px 10px 8px #b6499e;
+}
+
+h1{
+    text-shadow: 2px 4px 4px  black;
+}
+
+p{
+    font-size: large;
+    color: gray;
+}
+
+#colorActual{
+    background-color: #cba6c3;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+    font-size: larger;
+    text-transform: uppercase;
+    border-radius: 20px;
+    box-shadow: 2px 4px 8px 1px rgb(106, 29, 42);
+}
+
+button {
+    background-color: red;
+    box-shadow: 0 10px 20px red;
+    width: 100px;
+    height: 100px;
+    font-size: 17px;
+    text-align: center;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 20px;
+
+}
+        
+button:hover {
+    transform: translateY(-3px);
+    background-color: green;
+    color: white;
+    box-shadow: 0 10px 20px rgb(4, 255, 0);
+}
+        
+button:active {
+    transform: translateY(0);
+}
+        
